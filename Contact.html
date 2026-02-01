@@ -1,0 +1,155 @@
+<DOCTYPE! html>
+    <html>
+        <head>
+            <title>Home</title>
+            <link rel="icon" href="Thomas3.png" type="x-icon">
+            <style>
+                @keyframes gradientShift {
+                    0% {
+                        background-position: 0% 50%;
+                    }
+                    50% {
+                        background-position: 100% 50%;
+                    }
+                    100% {
+                        background-position: 0% 50%;
+                    }
+                }
+                #links {
+                    background-color: rgb(19, 117, 150);
+                }
+                #links a{
+                    margin-right: 1%;
+                    text-decoration: none;
+                    text-align: center;
+                }
+                #links a:hover{
+                    background-color: white;
+                    border-radius: 20%;
+                    opacity: 0.5;
+                }
+                #contact-link:visited {
+                    color: rgb(0, 238, 255);
+                    
+                }
+                #links a:visited:not(#contact-link) {
+                    color:rgb(17, 0, 255)
+                }
+                * {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+  background-color: rgb(0, 238, 255);
+  padding: 2.5%;
+  text-align: center;
+  font-size: 250%;
+  color: white;
+}
+
+nav {
+  float: left;
+  width: 30%;
+  height: 50%;
+  background: linear-gradient(-45deg, aqua, #2e7eb7, #3d98d8, #1e5a96);
+  background-size: 400% 400%;
+  animation: gradientShift 4s ease infinite;
+  padding: 3%;
+  text-align: center;
+  padding-top: 4%;
+  color: white;
+}
+
+
+nav ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+article {
+  float: left;
+  padding: 2%;
+  padding-left: 0.1%;
+  width: 70%;
+  background-color: #f1f1f1;
+  height: 50%;
+}
+
+article p{
+    padding-left: 25%;
+    padding-top: 2%;
+}
+
+
+section::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+
+footer {
+  background-color: rgb(19, 117, 150);
+  padding: 10px;
+  text-align: center;
+  color: white;
+}
+
+
+@media (max-width: 600px) {
+  nav, article {
+    width: 100%;
+    height: auto;
+  }
+}
+            </style>
+        </head>
+        <body>
+            <center>
+            <div id="links">
+            <a href="Home.html" id="home-link">Home</a>
+            <a href="About.html" id="about-link">About Me</a>
+            <a href="Contact.html" id="contact-link">Contact Me</a>
+        </div>
+    </center>
+    </head>
+<body>
+
+<header>
+  <h2> Contact Me 🤙</h2>
+</header>
+
+<section>
+  <nav>
+    <h1>Social Links 💕</h1>
+    <ul>
+      <li><a href="https://www.facebook.com/thomas.galarosa.94">Facebook</a></li>
+      <li><a href="https://www.youtube.com/@thomasdv___">Youtube</a></li>
+      <li><a href="https://www.instagram.com/thomass_sobig/">Instagram</a></li>
+    </ul>
+  </nav>
+  
+  <article>
+    <center>
+    <h1>Contact Info❓</h1>
+    </center>
+    <p>
+        
+👥 Name: Thomas Galarosa – The person you’re trying to reach<br>
+📱 Phone: +63 936499234 – For calls and urgent messages<br>
+✉️ Email: Thomaspogwapo@email.com - For inquiries and official communication<br>
+📍 Location: Banga, Philippines – Where the person or business is located<br>
+
+  </article>
+</section>
+
+<footer>
+  <p>Copyright &copy; 2025</p>
+</footer>
+
+</body>
+</html>

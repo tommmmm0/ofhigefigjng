@@ -1,0 +1,112 @@
+<DOCTYPE! html>
+    <html>
+        <head>
+            <title>Home</title>
+            <link rel="icon" href="Thomas3.png" type="x-icon">
+            <style>
+                #links {
+                    background-color: rgb(19, 117, 150);
+                }
+                #links a{
+                    margin-right: 1%;
+                    text-decoration: none;
+                    text-align: center;
+                }
+                #links a:hover{
+                    background-color: white;
+                    border-radius: 20%;
+                    opacity: 0.5;
+                
+                }
+                #home-link:visited {
+                    color: rgb(0, 238, 255);
+                }
+                #links a:visited:not(#home-link) {
+                    color:rgb(17, 0, 255)
+                }
+                #profile{
+                    background-color: aqua;
+                }
+                .image-container:hover img {
+                transform: scale(1);
+                border-radius: 5%;
+                box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+                border-color: rgba(255,255,255,1);
+                animation: 1s bounce;
+                }
+
+                .image-container:active img {
+                transform: scale(0.5);
+               }
+               .bounce {
+                animation: bounce 0.5s;
+               }
+
+               @keyframes bounce {
+               0%   { transform: scale(1); }
+               30%  { transform: scale(1.2); }
+               50%  { transform: scale(0.9); }
+               70%  { transform: scale(1.05); }
+               100% { transform: scale(1); }
+               }
+               #edb{
+                font-family: 'Brush Script MT', cursive;
+                text-align: center;
+               }
+               #table td h2{
+                font-family: 'Brush Script MT', cursive;
+               }
+               #table td {
+                text-align: center;
+                vertical-align: middle;
+               }
+               #foot{
+                background-color: rgb(19, 117, 150);
+                padding: 0.8%;
+               }
+               #foot p{
+                color: aqua;
+                margin-bottom: 0;
+                text-align: center;
+               }
+            </style>
+        </head>
+        <body>
+            <center>
+            <div id="links">
+            <a href="Home.html" id="home-link">Home</a>
+            <a href="About.html" id="about-link">About Me</a>
+            <a href="Contact.html" id="contact-link">Contact Me</a>
+        </div>
+        <div id="profile">
+        <table>
+            <tr>
+        <td><div class="image-container" id="clickImage"><a href="https://www.facebook.com/thomas.galarosa.94"><img src="Thomas.png" height="200" width="200"></a></div></td>
+        <td><h1>Thomas Galarosa</h1>
+            <p>🏠: Bo.2 Banga South Cotabato</p>
+            <p>👦: 15</p>
+            <p>‎ ‎ ♂: Male</p></td>
+            </tr>
+        </table>
+    </div>
+    </center>
+    <h1 id="edb">Educational Background</h1>
+    <center>
+    <table cellpadding="25" id="table">
+    <tr>
+    <td><h2>College</h2>
+    <div class="image-container" id="clickImage"><a href="https://www.facebook.com/TheMSUGensan"><img src="msu.png" height="50%" width="50%"></a></div></td>
+    <td><h2>Senior High School</h2>
+    <div class="image-container" id="clickImage"><a href="https://www.facebook.com/knchsjhsofficial"><img src="kn.png" height="40%" width="40%"></a></div></td>
+    <td><h2>Secondary</h2>
+    <div class="image-container" id="clickImage"><a href="https://www.facebook.com/ndbangainc"><img src="ndb.png" height="70%" width="70%"></a></div></td>
+    <td><h2>Elementary</h2>
+    <div class="image-container" id="clickImage"><a href="https://www.facebook.com/depedr12pges"><img src="pg.png" height="50%" width="50%"></a></div></td>
+    </tr>
+    </table>
+    <div id="foot">
+        <p>Copyright &copy; 2025</p>
+    </div>
+    </center>
+    </body>
+    </html>
